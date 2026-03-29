@@ -1,0 +1,39 @@
+name: meeting-summary-basic
+version: 1.0.0
+description: Generate simple meeting summaries with action items
+author: Simon
+license: MIT
+openclaw: ">=2026.2.26"
+tags:
+  - productivity
+  - meeting
+  - summary
+  - notes
+
+commands:
+  - name: summarize
+    description: Summarize recent meeting content
+    usage: /summarize [options]
+    options:
+      - name: input
+        description: Text to summarize
+        type: string
+      - name: minutes
+        description: Meeting duration in minutes
+        type: number
+      - name: attendees
+        description: Number of attendees
+        type: number
+
+  - name: summarize file
+    description: Summarize meeting from file
+    usage: /summarize file <path>
+
+  - name: summarize history
+    description: Show past meeting summaries
+    usage: /summarize history
+
+metadata:
+  category: Productivity
+  security: local-only
+  external-calls: none

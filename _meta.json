@@ -1,0 +1,96 @@
+{
+  "name": "meeting-summary-basic",
+  "version": "1.0.0",
+  "description": "Generate simple meeting summaries with action items - 100% private, 0% cloud",
+  "author": "Simon",
+  "license": "MIT",
+  "homepage": "https://github.com/simon/meeting-summary-basic",
+  "repository": "https://github.com/simon/meeting-summary-basic",
+  "openclaw": {
+    "min_version": "2026.2.26",
+    "max_version": null
+  },
+  "categories": [
+    "productivity",
+    "meeting",
+    "notes"
+  ],
+  "tags": [
+    "meeting",
+    "summary",
+    "notes",
+    "action-items",
+    "productivity",
+    "local-only",
+    "privacy"
+  ],
+  "keywords": [
+    "meeting summary",
+    "action items",
+    "meeting notes",
+    "meeting documentation",
+    "meeting recap"
+  ],
+  "dependencies": [],
+  "security": {
+    "external_calls": false,
+    "credential_storage": false,
+    "network_access": false,
+    "file_access": true,
+    "sandboxed": false,
+    "verified": true
+  },
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "install_methods": [
+    "clawhub",
+    "git"
+  ],
+  "commands": [
+    {
+      "name": "summarize",
+      "description": "Summarize meeting from text input",
+      "usage": "/summarize --input <text>"
+    },
+    {
+      "name": "summarize file",
+      "description": "Summarize meeting from file",
+      "usage": "/summarize file <path>"
+    },
+    {
+      "name": "summarize history",
+      "description": "Show past meeting summaries",
+      "usage": "/summarize history"
+    }
+  ],
+  "features": [
+    "Text-based meeting summarization",
+    "Action item extraction",
+    "Owner assignment detection",
+    "Priority inference",
+    "Local-only processing",
+    "History tracking",
+    "File input support"
+  ],
+  "pricing": {
+    "free": true,
+    "paid": false,
+    "open_source": true,
+    "license_type": "MIT"
+  },
+  "documentation": {
+    "main": "SKILL.md",
+    "readme": "README.md",
+    "install": "INSTALL.md"
+  },
+  "support": {
+    "issues": "https://github.com/simon/meeting-summary-basic/issues",
+    "discussions": "https://github.com/simon/meeting-summary-basic/discussions",
+    "community": "https://community.mattermost.com"
+  },
+  "screenshots": [],
+  "videos": []
+}
